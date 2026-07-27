@@ -1,0 +1,18 @@
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 编辑器与 IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 本地 Agent 配置与关联的 Skills
+.codex/
+.claude/
+
+# Tampermonkey 本地导出与备份文件
+*.user.js.bak
+*.user.js.backup
